@@ -1,9 +1,0 @@
-{
-  "name": "Sushi Delivery — Outil interne",
-  "short_name": "Sushi Delivery",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#090a0c",
-  "theme_color": "#ff0757",
-  "lang": "fr"
-}
